@@ -1,0 +1,16 @@
+# Byte‑code
+*.pyc
+__pycache__/
+
+# Environment
+.env
+state.json
+state.json.tmp
+
+# IDE/OS files
+.DS_Store
+.vscode/
+.idea/
+
+# Virtual environment
+venv/

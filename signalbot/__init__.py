@@ -1,0 +1,1 @@
+"""Telegram crypto signal bot."""
