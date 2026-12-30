@@ -1,0 +1,168 @@
+=== score SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [score], last 1460 days, after fees
+Signals: 341
+  target: 114
+  stop: 225
+  expired: 2
+Profitable: 34%
+Average per trade: -0.09 R   (R = the amount risked)
+Total: -31.8 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_score.csv
+=== score BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [score], last 1460 days, after fees
+Signals: 395
+  target: 139
+  stop: 255
+  expired: 1
+Profitable: 35%
+Average per trade: -0.05 R   (R = the amount risked)
+Total: -20.5 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_score.csv
+=== ema_cross SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [ema_cross], last 1460 days, after fees
+Signals: 64
+  target: 25
+  stop: 39
+  expired: 0
+Profitable: 39%
+Average per trade: +0.06 R   (R = the amount risked)
+Total: +3.8 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_ema_cross.csv
+=== ema_cross BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [ema_cross], last 1460 days, after fees
+Signals: 68
+  target: 29
+  stop: 39
+  expired: 0
+Profitable: 43%
+Average per trade: +0.16 R   (R = the amount risked)
+Total: +11.1 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_ema_cross.csv
+=== bollinger SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [bollinger], last 1460 days, after fees
+Signals: 184
+  target: 59
+  stop: 125
+  expired: 0
+Profitable: 32%
+Average per trade: -0.16 R   (R = the amount risked)
+Total: -28.7 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_bollinger.csv
+=== bollinger BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [bollinger], last 1460 days, after fees
+Signals: 178
+  target: 57
+  stop: 121
+  expired: 0
+Profitable: 32%
+Average per trade: -0.14 R   (R = the amount risked)
+Total: -25.3 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_bollinger.csv
+=== supertrend SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [supertrend], last 1460 days, after fees
+Signals: 64
+  target: 31
+  stop: 32
+  expired: 1
+Profitable: 50%
+Average per trade: +0.39 R   (R = the amount risked)
+Total: +24.9 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_supertrend.csv
+=== supertrend BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [supertrend], last 1460 days, after fees
+Signals: 62
+  target: 21
+  stop: 41
+  expired: 0
+Profitable: 34%
+Average per trade: -0.09 R   (R = the amount risked)
+Total: -5.3 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_supertrend.csv
+=== stoch_rsi SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [stoch_rsi], last 1460 days, after fees
+Signals: 309
+  target: 98
+  stop: 210
+  expired: 1
+Profitable: 32%
+Average per trade: -0.15 R   (R = the amount risked)
+Total: -46.9 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_stoch_rsi.csv
+=== stoch_rsi BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [stoch_rsi], last 1460 days, after fees
+Signals: 215
+  target: 77
+  stop: 138
+  expired: 0
+Profitable: 36%
+Average per trade: -0.03 R   (R = the amount risked)
+Total: -6.0 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_stoch_rsi.csv
+=== macd SELL
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h SELL [macd], last 1460 days, after fees
+Signals: 326
+  target: 110
+  stop: 214
+  expired: 2
+Profitable: 34%
+Average per trade: -0.09 R   (R = the amount risked)
+Total: -28.4 R
+Random entries average: -0.13 R
+Every signal is listed in signals_BTCUSDT_4h_SELL_macd.csv
+=== macd BUY
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BTCUSDT 4h BUY [macd], last 1460 days, after fees
+Signals: 308
+  target: 100
+  stop: 206
+  expired: 2
+Profitable: 33%
+Average per trade: -0.12 R   (R = the amount risked)
+Total: -37.7 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BTCUSDT_4h_BUY_macd.csv

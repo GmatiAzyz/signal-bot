@@ -1,0 +1,168 @@
+=== ETHUSDT SELL supertrend
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+ETHUSDT 4h SELL [supertrend], last 1460 days, after fees
+Signals: 53
+  target: 18
+  stop: 34
+  expired: 1
+Profitable: 36%
+Average per trade: -0.01 R   (R = the amount risked)
+Total: -0.7 R
+Random entries average: -0.14 R
+Every signal is listed in signals_ETHUSDT_4h_SELL_supertrend.csv
+=== ETHUSDT BUY ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+ETHUSDT 4h BUY [ema_cross], last 1460 days, after fees
+Signals: 74
+  target: 23
+  stop: 51
+  expired: 0
+Profitable: 31%
+Average per trade: -0.16 R   (R = the amount risked)
+Total: -11.5 R
+Random entries average: -0.05 R
+Every signal is listed in signals_ETHUSDT_4h_BUY_ema_cross.csv
+=== ETHUSDT SELL ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+ETHUSDT 4h SELL [ema_cross], last 1460 days, after fees
+Signals: 71
+  target: 20
+  stop: 51
+  expired: 0
+Profitable: 28%
+Average per trade: -0.24 R   (R = the amount risked)
+Total: -17.0 R
+Random entries average: -0.14 R
+Every signal is listed in signals_ETHUSDT_4h_SELL_ema_cross.csv
+=== SOLUSDT SELL supertrend
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+SOLUSDT 4h SELL [supertrend], last 1460 days, after fees
+Signals: 63
+  target: 22
+  stop: 41
+  expired: 0
+Profitable: 35%
+Average per trade: -0.00 R   (R = the amount risked)
+Total: -0.3 R
+Random entries average: -0.06 R
+Every signal is listed in signals_SOLUSDT_4h_SELL_supertrend.csv
+=== SOLUSDT BUY ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+SOLUSDT 4h BUY [ema_cross], last 1460 days, after fees
+Signals: 74
+  target: 29
+  stop: 45
+  expired: 0
+Profitable: 39%
+Average per trade: +0.12 R   (R = the amount risked)
+Total: +8.5 R
+Random entries average: -0.13 R
+Every signal is listed in signals_SOLUSDT_4h_BUY_ema_cross.csv
+=== SOLUSDT SELL ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+SOLUSDT 4h SELL [ema_cross], last 1460 days, after fees
+Signals: 77
+  target: 28
+  stop: 49
+  expired: 0
+Profitable: 36%
+Average per trade: +0.03 R   (R = the amount risked)
+Total: +2.5 R
+Random entries average: -0.05 R
+Every signal is listed in signals_SOLUSDT_4h_SELL_ema_cross.csv
+=== BNBUSDT SELL supertrend
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BNBUSDT 4h SELL [supertrend], last 1460 days, after fees
+Signals: 50
+  target: 13
+  stop: 36
+  expired: 1
+Profitable: 26%
+Average per trade: -0.29 R   (R = the amount risked)
+Total: -14.6 R
+Random entries average: -0.11 R
+Every signal is listed in signals_BNBUSDT_4h_SELL_supertrend.csv
+=== BNBUSDT BUY ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BNBUSDT 4h BUY [ema_cross], last 1460 days, after fees
+Signals: 82
+  target: 29
+  stop: 53
+  expired: 0
+Profitable: 35%
+Average per trade: -0.05 R   (R = the amount risked)
+Total: -3.8 R
+Random entries average: -0.07 R
+Every signal is listed in signals_BNBUSDT_4h_BUY_ema_cross.csv
+=== BNBUSDT SELL ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+BNBUSDT 4h SELL [ema_cross], last 1460 days, after fees
+Signals: 77
+  target: 27
+  stop: 49
+  expired: 1
+Profitable: 35%
+Average per trade: -0.03 R   (R = the amount risked)
+Total: -2.4 R
+Random entries average: -0.11 R
+Every signal is listed in signals_BNBUSDT_4h_SELL_ema_cross.csv
+=== XRPUSDT SELL supertrend
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+XRPUSDT 4h SELL [supertrend], last 1460 days, after fees
+Signals: 61
+  target: 24
+  stop: 36
+  expired: 1
+Profitable: 41%
+Average per trade: +0.14 R   (R = the amount risked)
+Total: +8.6 R
+Random entries average: +0.05 R
+Every signal is listed in signals_XRPUSDT_4h_SELL_supertrend.csv
+=== XRPUSDT BUY ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+XRPUSDT 4h BUY [ema_cross], last 1460 days, after fees
+Signals: 71
+  target: 21
+  stop: 50
+  expired: 0
+Profitable: 30%
+Average per trade: -0.19 R   (R = the amount risked)
+Total: -13.7 R
+Random entries average: -0.13 R
+Every signal is listed in signals_XRPUSDT_4h_BUY_ema_cross.csv
+=== XRPUSDT SELL ema_cross
+Downloading candles...
+Replaying the bot, this can take a few minutes...
+
+XRPUSDT 4h SELL [ema_cross], last 1460 days, after fees
+Signals: 79
+  target: 39
+  stop: 39
+  expired: 1
+Profitable: 51%
+Average per trade: +0.43 R   (R = the amount risked)
+Total: +34.0 R
+Random entries average: +0.05 R
+Every signal is listed in signals_XRPUSDT_4h_SELL_ema_cross.csv

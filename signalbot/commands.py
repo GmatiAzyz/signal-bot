@@ -8,8 +8,9 @@ HELP = (
     "/remove BTCUSDT\n"
     "/list\n"
     "/tf 1h  (5m 15m 1h 4h 1d)\n"
-    "/strategy score|ema_cross|bollinger|supertrend|stoch_rsi|macd\n"
-    "/scan  check now"
+    "/strategy — show available strategies\n"
+    "/strategy score — change strategy\n"
+    "/scan — check now\n"
 )
 
 
